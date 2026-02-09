@@ -8,7 +8,7 @@ struct RootView: View {
             List(selection: $appState.selectedSidebarItem) {
                 ForEach(AppState.SidebarItem.allCases) { item in
                     Label(item.rawValue, systemImage: iconName(for: item))
-                        .tag(item as AppState.SidebarItem?)
+                        .tag(item)
                 }
             }
             .listStyle(.sidebar)

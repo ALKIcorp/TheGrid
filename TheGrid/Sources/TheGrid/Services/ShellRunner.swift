@@ -1,7 +1,7 @@
 import Foundation
 
 struct ShellRunner {
-    struct ShellResult {
+    struct ShellResult: Equatable {
         let output: String
         let error: String
         let exitCode: Int32

@@ -1,0 +1,173 @@
+{
+  "": {
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/master.swiftdeps"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/App/AppState.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AppState.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AppState.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AppState~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AppState.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AppState.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/App/SettingsStore.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsStore.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsStore.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsStore~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsStore.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsStore.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/App/TheGridApp.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TheGridApp.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TheGridApp.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TheGridApp~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TheGridApp.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TheGridApp.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Domain/DbConnectionProfile.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbConnectionProfile.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbConnectionProfile.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbConnectionProfile~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbConnectionProfile.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbConnectionProfile.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Domain/DbModels.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbModels.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbModels.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbModels~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbModels.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbModels.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Domain/PortInfo.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortInfo.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortInfo.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortInfo~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortInfo.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortInfo.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Parsers/LsofParser.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/LsofParser.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/LsofParser.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/LsofParser~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/LsofParser.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/LsofParser.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Security/AuthorizationService.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AuthorizationService.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AuthorizationService.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AuthorizationService~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AuthorizationService.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AuthorizationService.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Security/KeychainService.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/KeychainService.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/KeychainService.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/KeychainService~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/KeychainService.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/KeychainService.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Services/DbService.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbService.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbService.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbService~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbService.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DbService.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Services/HttpProbe.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/HttpProbe.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/HttpProbe.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/HttpProbe~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/HttpProbe.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/HttpProbe.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Services/PortKiller.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortKiller.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortKiller.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortKiller~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortKiller.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortKiller.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Services/PortScanner.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortScanner.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortScanner.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortScanner~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortScanner.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortScanner.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Services/ShellRunner.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/ShellRunner.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/ShellRunner.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/ShellRunner~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/ShellRunner.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/ShellRunner.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/UI/Database/AddProfileSheet.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AddProfileSheet.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AddProfileSheet.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AddProfileSheet~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AddProfileSheet.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/AddProfileSheet.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/UI/Database/DatabaseView.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseView.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseView.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseView~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseView.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseView.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/UI/Database/QueryResultView.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/QueryResultView.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/QueryResultView.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/QueryResultView~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/QueryResultView.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/QueryResultView.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/UI/Database/SQLRunnerView.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SQLRunnerView.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SQLRunnerView.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SQLRunnerView~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SQLRunnerView.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SQLRunnerView.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/UI/Ports/PortsView.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsView.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsView.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsView~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsView.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsView.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/UI/RootView.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/RootView.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/RootView.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/RootView~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/RootView.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/RootView.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/UI/Settings/SettingsView.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsView.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsView.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsView.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/SettingsView.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/Utils/TimestampFormatter.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TimestampFormatter.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TimestampFormatter.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TimestampFormatter~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TimestampFormatter.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/TimestampFormatter.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/ViewModels/DatabaseViewModel.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseViewModel.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseViewModel.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseViewModel.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/DatabaseViewModel.dia"
+  },
+  "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/Sources/TheGrid/ViewModels/PortsViewModel.swift": {
+    "dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsViewModel.d",
+    "object": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsViewModel.swift.o",
+    "swiftmodule": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsViewModel.swiftdeps",
+    "diagnostics": "/Volumes/ALKI SD/MACBOOK PRO STORAGE/ALKI Corp Dev/The Grid/TheGrid/.build/arm64-apple-macosx/debug/TheGrid.build/PortsViewModel.dia"
+  }
+}

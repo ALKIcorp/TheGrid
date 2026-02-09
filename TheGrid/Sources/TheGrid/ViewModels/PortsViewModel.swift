@@ -10,6 +10,7 @@ final class PortsViewModel: ObservableObject {
     @AppStorage("autoRefreshEnabled") var autoRefreshEnabled: Bool = true
     @AppStorage("refreshInterval") var refreshInterval: Double = 3.0
     @Published var filterText: String = ""
+    @Published var errorMessage: String?
 
     private let scanner: PortScanner
     private let httpProbe: HttpProbe
@@ -44,9 +45,17 @@ final class PortsViewModel: ObservableObject {
             let probed = await httpProbe.probePorts(scanned)
             self.ports = probed
             self.lastSync = Date()
+            self.errorMessage = nil // Clear error on success
         } catch {
             self.ports = []
             self.lastSync = Date()
+            if let psError = error as? PortScannerError {
+                self.errorMessage = psError.localizedDescription
+                print("PortScannerError: \(psError.localizedDescription)")
+            } else {
+                self.errorMessage = "An unexpected error occurred: \(error.localizedDescription)"
+                print("Unexpected error: \(error.localizedDescription)")
+            }
         }
     }
 

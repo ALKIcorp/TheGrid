@@ -7,6 +7,13 @@ struct PortsView: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            if let errorMessage = viewModel.errorMessage {
+                Text(errorMessage)
+                    .font(.callout)
+                    .foregroundStyle(.red)
+                    .padding(.horizontal)
+                    .padding(.top, 5)
+            }
             header
             Divider()
             table
@@ -24,10 +31,14 @@ struct PortsView: View {
                 .toggleStyle(.button)
                 .help("Auto Refresh")
                 .onChange(of: viewModel.autoRefreshEnabled) { _, _ in
-                    viewModel.startAutoRefresh()
+                    DispatchQueue.main.async {
+                        viewModel.startAutoRefresh()
+                    }
                 }
                 .onChange(of: viewModel.refreshInterval) { _, _ in
-                    viewModel.startAutoRefresh()
+                    DispatchQueue.main.async {
+                        viewModel.startAutoRefresh()
+                    }
                 }
             }
 
@@ -46,7 +57,9 @@ struct PortsView: View {
             }
         }
         .onAppear {
-            Task { await viewModel.refresh() }
+            DispatchQueue.main.async {
+                Task { await viewModel.refresh() }
+            }
         }
     }
 
