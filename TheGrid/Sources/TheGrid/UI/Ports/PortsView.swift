@@ -23,10 +23,10 @@ struct PortsView: View {
                 }
                 .toggleStyle(.button)
                 .help("Auto Refresh")
-                .onChange(of: viewModel.autoRefreshEnabled) { _ in
+                .onChange(of: viewModel.autoRefreshEnabled) { _, _ in
                     viewModel.startAutoRefresh()
                 }
-                .onChange(of: viewModel.refreshInterval) { _ in
+                .onChange(of: viewModel.refreshInterval) { _, _ in
                     viewModel.startAutoRefresh()
                 }
             }

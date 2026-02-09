@@ -11,7 +11,7 @@ struct DatabaseView: View {
             sidebar
             detail
         }
-        .onChange(of: viewModel.selectedProfile) { profile in
+        .onChange(of: viewModel.selectedProfile) { _, profile in
             if let profile {
                 Task { await viewModel.connect(profile: profile) }
             }
